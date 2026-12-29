@@ -117,6 +117,7 @@ Open an issue on the mod's page at [github.com/BerZerker96](https://github.com/B
 
 | Who | For |
 |---|---|
+| **mark-mon** | The VR framework is built on: XrBridge OpenXR host, vrkit VR panel, proxy loader, Stereo Rebuild |
 | **[junminlee2004](https://github.com/junminlee2004)** | The native PC ports, [GRRport](https://github.com/junminlee2004/GRRport) and [GR2port](https://github.com/junminlee2004/GR2port). This mod would not exist without them |
 | **[shadPS4](https://github.com/shadps4-emu/shadPS4)** | The PS4 emulator the ports are based on |
 | **[Khronos](https://github.com/KhronosGroup/OpenXR-SDK)** | OpenXR |
