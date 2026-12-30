@@ -6,6 +6,11 @@
 
 **Play Gravity Rush Remastered and Gravity Rush 2 in VR.** One file per game. Works with any OpenXR headset.
 
+
+<img width="6644" height="2668" alt="grrr" src="https://github.com/user-attachments/assets/9fac8b27-08ac-4648-a3ad-fe2e66e3c9a4" />
+
+
+
 ---
 
 ## 📦 Install
